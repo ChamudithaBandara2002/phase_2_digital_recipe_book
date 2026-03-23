@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Crust - Add Recipe</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+        <div class="circle">
+            <img src="Images/logo.png" alt="Logo">
+        </div>
+        <h2><b>Golden Crust</b></h2>
+    </div>
+
+    <div class="head">
+        <h5><B>WELCOME TO OUR PAGE</B></h5>
+    </div>
+
+</header>
+
+<!-- Body Area -->
+
+    <div class="form-container">
+        <div class="card form-body p-4 mt-4">
+            <div class="card-body">
+                <h2 class="form-Head mb-2">Add Your Recipe</h2>
+                <p class="text-muted mb-4">Share your best pizza or melt recipe with full details.</p>
+
+                <form id="recipeForm" novalidate class="form-bdy">
+                    <div class="mb-3">
+                        <label for="foodImage" class="form-label">Recipe Image</label>
+                        <input type="file" class="form-control" id="foodImage" name="foodImage" required>
+                        <div class="invalid-feedback" id="foodImageError"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="foodName" class="form-label">Recipe Name</label>
+                        <input type="text" class="form-control" id="foodName" name="food_name" placeholder="Enter food name" required>
+                        <div class="invalid-feedback" id="foodNameError"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="foodCategory" class="form-label">Category</label>
+                        <select class="form-select" id="foodCategory" name="food_category" required>
+                            <option value="">Select category</option>
+                            <option value="pizza">Pizza</option>
+                            <option value="melt">Melt</option>
+                        </select>
+                        <div class="invalid-feedback" id="categoryError"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="emailAddress" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="emailAddress" name="email" placeholder="you@example.com" required>
+                        <div class="invalid-feedback" id="emailError"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="ingredients" class="form-label">Ingredients</label>
+                        <textarea class="form-control" id="ingredients" name="ingredients" rows="3" placeholder="Enter ingredients" required></textarea>
+                        <div class="invalid-feedback" id="ingredientsError"></div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="instructions" class="form-label">Cooking Instructions</label>
+                        <textarea class="form-control" id="instructions" name="instructions" rows="4" placeholder="Enter cooking instructions" required></textarea>
+                        <div class="invalid-feedback" id="instructionsError"></div>
+                    </div>
+
+                    <div id="formSuccess" class="alert alert-success d-none" role="alert">Recipe submitted successfully.</div>
+
+                    <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-secondary" onclick="window.location='index.html'">Back</button>
+                        <button type="submit" class="btn btn-primary">Submit Recipe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h3>Try Now</h3>
+                <p>Pizzas</p>
+                <p>Melts</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>About</h3>
+                <p>About Us</p>
+                <p>Feedback</p>
+                <p>Hot-line</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Policy</h3>
+                <p>Terms & Conditions</p>
+                <p>Privacy Policy</p>
+            </div>
+        </div>
+
+        <div class="social"><br>
+            <h3>Find Us on Social Media.</h3>
+
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/"><img src="Images/Facebook.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/"><img src="Images/Insta.png" alt="Instagram"></a>
+                </div>
+
+                <p class="copyright">
+                    © 2026 Pizza Hut, Inc. All rights reserved. The Pizza Hut name, logos, 
+                    and related marks are trademarks of Pizza Hut, Inc.
+                </p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,944 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial;
+}
+
+
+/* HEADER */
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#d6a9a9;
+    margin-top: 20px;
+    font-style:italic;
+}
+
+.header h2{
+    padding-left: 20px;
+    font-family: Libre Baskerville;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width: 80px;
+    height: auto;
+    margin: 0;
+    padding-right: 10px;
+
+}
+
+.circle{
+width:40px;
+height:40px;
+background:#ccc;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:10px;
+}
+
+
+/* bdy class */
+
+.bdy{
+background:#b31212;
+height:600px;
+position:relative;
+overflow:hidden;
+margin-top: 30px;
+margin-bottom: 30px;
+margin-left: -150px;
+}
+
+.signin{
+position:absolute;
+top:20px;
+right:40px;
+}
+
+.signin a{
+color:white;
+text-decoration:none;
+padding:8px 18px;
+border:2px solid white;
+border-radius:20px;
+transition:0.3s;
+}
+
+.signin a:hover{
+background:white;
+color:#b31212;
+}
+
+.slide{
+    width: 100%;
+    height: 120%;
+}
+
+/* bdy CONTAINER */
+
+.bdy-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:100%;
+padding:80px;
+}
+
+
+/* LEFT PIZZA */
+
+.pizza-left img{
+width:380px;
+animation:rotatePizza 25s linear infinite;
+position: relative;
+}
+
+/* first pizza */
+.first{
+    width:350px;
+    transform: rotate(-20deg); 
+    top: 100px;
+    margin-left: -350px;
+}
+
+/* second pizza */
+.second{
+    width:350px;
+    position:absolute;
+    left:280px;
+    top: -100px;
+    margin-left: -30px;
+    transform: rotate(20deg); 
+}
+
+
+/* PIZZA BOY */
+
+.pizza-boy img{
+width:250px;
+opacity:0.8;
+animation:floatPizza 6s ease-in-out infinite;
+}
+
+/* CENTER TEXT */
+
+.bdy-text{
+text-align:center;
+margin-left: 60px;
+color:white;
+}
+
+.bdy-text h1{
+font-size:40px;
+margin:10px;
+}
+
+.bdy-text p{
+font-size:18px;
+margin:10px 0 20px;
+}
+
+.cheese{
+width:200px;
+height: 200px;
+}
+
+
+/* ORDER BUTTON */
+
+.SignIn-btn{
+padding:12px 30px;
+border:none;
+background:gold;
+color:black;
+font-weight:bold;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.SignIn-btn:hover{
+background:white;
+transform:scale(1.05);
+}
+
+
+/* FOOTER */
+
+.footer{
+background:black;
+color:white;
+padding:40px;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-around;
+}
+
+.footer-column h3{
+margin-bottom:10px;
+}
+
+.social{
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.social h3{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.social-icons{
+    margin-bottom:20px;
+}
+
+.social-icons a img{
+    width:60px;
+    height:60px;
+    margin:0 10px;
+    background:white;
+    padding:8px;
+    border-radius:50%;
+}
+
+.social-icons a img:hover{
+    transform:scale(1.1);
+    transition:0.3s;
+}
+
+.copyright{
+    font-size:14px;
+    color:#9ca3af;
+}
+
+/* ANIMATIONS */
+
+@keyframes rotatePizza{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+@keyframes floatPizza{
+
+0%{transform:translateY(0px);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0px);}
+
+}
+
+/* SignIn */
+.form {
+    margin: 0 auto; 
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+    background-color: #ffffff;
+    padding: 30px;
+    width: 450px;
+    border-radius: 20px;
+
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+::placeholder {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.form button {
+  align-self: flex-end;
+}
+
+.flex-column > label {
+  color: #151717;
+  font-weight: 600;
+}
+
+.inputForm {
+  border: 1.5px solid #ecedec;
+  border-radius: 10px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  transition: 0.2s ease-in-out;
+  width:80%;
+}
+
+.input {
+  margin-left: 10px;
+  border-radius: 10px;
+  border: none;
+  width: 85%;
+  height: 100%;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.inputForm:focus-within {
+  border: 1.5px solid #2d79f3;
+}
+
+.flex-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.flex-row > div > label {
+  font-size: 14px;
+  color: black;
+  font-weight: 400;
+}
+
+.span {
+  font-size: 14px;
+  margin-left: 5px;
+  color: #2d79f3;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.button-submit {
+  margin: 20px 0 10px 0;
+  background-color: #151717;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  border-radius: 10px;
+  height: 50px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.button-submit:hover {
+  background-color: #252727;
+}
+
+.p {
+  text-align: center;
+  color: black;
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+#message {
+  text-align: center;
+  color: rgb(255, 0, 0);
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Recipe Page */
+/* Section title */
+
+.section-title{
+  text-align:center;
+  margin-top:40px;
+  margin-bottom:20px;
+  font-weight:bold;
+  background-color: #d6d4d4;
+  font-size: 30px;
+  padding: 10px;
+}
+
+/* Card spacing */
+
+.container{
+margin-bottom:40px;
+}
+
+/* Card style */
+
+.card{
+border:1px solid #ddd;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+/* Card Title */
+.card h2{
+  font-size: 20px;
+  font-display: block;
+}
+/* Hover effect */
+
+.card:hover{
+transform:scale(1.05);
+}
+
+/* Image size */
+
+.card-img-top{
+height:180px;
+object-fit:cover;
+}
+
+/* Card body */
+
+.card-body{
+text-align:center;
+}
+
+/* Seemore Button */
+
+.Seemore-btn{
+margin-top:10px;
+width:100px;
+}
+
+/* Nav Bar */
+.nav-bar{
+  margin: 20px 0;
+  height: 10px;
+  font-size: 150%;
+}
+
+/* Add Recipe Form */
+.form-group{
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Input and Select */
+
+.form-group input,
+.form-group select{
+    padding:10px;
+    width:250px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:14px;
+    transition:all 0.3s ease;
+    background:#f9f9f9;
+}
+
+/* Focus effect */
+
+.form-group input:focus,
+.form-group select:focus{
+    outline:none;
+    border-color:#ff7a18;
+    box-shadow:0 0 6px rgba(255,122,24,0.4);
+    background:#fff;
+}
+
+/* Textarea */
+
+textarea{
+    width:100%;
+    height:200px;
+    padding:12px;
+    resize:none;
+    border:1px solid #ccc;
+    border-radius:10px;
+    font-size:14px;
+    background:#f9f9f9;
+    transition:all 0.3s ease;
+}
+
+textarea:focus{
+    outline:none;
+    border-color:#ff7a18;
+    box-shadow:0 0 6px rgba(255,122,24,0.4);
+    background:white;
+}
+
+/* Image upload box */
+
+.image-box{
+    width:120px;
+    height:120px;
+    background:linear-gradient(135deg,#ff9a3c,#ff6a00);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:12px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* Hover effect */
+
+.image-box:hover{
+    transform:scale(1.05);
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+}
+
+
+/* Form layout */
+
+.food-form{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+}
+
+/* Top section */
+
+.top-section{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+/* Upload box */
+
+.image-upload{
+    width:120px;
+    height:120px;
+    background:#ff8c32;  
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:8px;
+    font-size: 16px;
+}
+
+.image-upload input{
+    width:100px;
+}
+
+/* Form groups */
+.bdy-add{
+  background:#b31212;
+  height:700px;
+  position:relative;
+  overflow:hidden;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  margin-left: -150px;
+  color: #ddd;
+  font-size: 150%;
+}
+
+.bdy-container-form{
+    width:80%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.form-group{
+    margin-top:18px;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Inputs */
+
+.form-group input,
+.form-group select{
+    padding:10px;
+    width:260px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus{
+    outline:none;
+    border-color:#ff5e00;
+    box-shadow:0 0 5px rgba(255,94,0,0.5);
+}
+
+/* Textarea */
+
+textarea{
+    width:260px;
+    height:150px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    resize:none;
+}
+
+/* Buttons */
+
+.buttons{
+    margin-top:20px;
+    display:flex;
+    gap:10px;
+}
+
+.buttons button{
+    padding:8px 18px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.back{
+    background:#ccc;
+}
+
+.submit{
+    background:#ff5e00;
+    color:white;
+}
+
+.submit:hover{
+    background:#e04d00;
+}
+
+/* recipe form */
+.form-body { 
+    max-width: 760px; 
+    margin: 2rem auto; 
+    box-shadow: 0 10px 24px rgba(0,0,0,0.08); 
+    border-radius: 12px; 
+}
+.form-Head { 
+    font-weight: 700; 
+    letter-spacing: 0.5px; 
+}
+.form-body{
+    background-color: #dbd8d8;
+    border-color: #151717;
+    border-style: solid;
+    border-width: 1px;
+}
+
+/* See More */
+.img-food{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:8px;
+}
+.form-control,
+.form-label{
+    justify-content: left;
+    text-align: left;
+}
+
+#ingredients{
+    height: 500px;
+}
+#instructions{
+    height: 610px;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Mobile devices (≤576px) */
+@media (max-width: 576px) {
+    /* Header */
+    .header {
+        padding: 10px 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header h2 {
+        padding-left: 0;
+        font-size: 1.2rem;
+    }
+
+    .logo {
+        gap: 5px;
+    }
+
+    .logo img {
+        width: 50px;
+    }
+
+    .circle {
+        width: 30px;
+        height: 30px;
+    }
+
+    /* Body sections */
+    .bdy {
+        margin-left: 0;
+        margin-top: 15px;
+        margin-bottom: 15px;
+        height: auto;
+        min-height: 400px;
+    }
+
+    .bdy-container {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .pizza-left {
+        order: 1;
+    }
+
+    .pizza-left img {
+        width: 200px;
+    }
+
+    .first {
+        width: 180px;
+        top: 50px;
+        margin-left: -180px;
+    }
+
+    .second {
+        width: 180px;
+        left: 150px;
+        top: -50px;
+        margin-left: -15px;
+    }
+
+    .pizza-boy img {
+        width: 150px;
+    }
+
+    .bdy-text {
+        margin-left: 0;
+        order: 2;
+    }
+
+    .bdy-text h1 {
+        font-size: 28px;
+    }
+
+    .bdy-text p {
+        font-size: 16px;
+    }
+
+    .cheese {
+        width: 120px;
+        height: 120px;
+    }
+
+    .SignIn-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    /* Signin form */
+    .form {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .inputForm {
+        width: 100%;
+    }
+
+    .input {
+        width: 90%;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 20px 10px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-column {
+        text-align: center;
+    }
+
+    .social {
+        padding: 20px 10px;
+    }
+
+    .social h3 {
+        font-size: 18px;
+    }
+
+    .social-icons a img {
+        width: 40px;
+        height: 40px;
+        margin: 0 5px;
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+
+    /* Recipe cards */
+    .section-title {
+        font-size: 24px;
+        padding: 8px;
+    }
+
+    .card-img-top {
+        height: 150px;
+    }
+
+    /* Navbar */
+    .nav-bar {
+        margin: 10px 0;
+        font-size: 100%;
+    }
+
+    .nav-bar .nav-link {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    /* Forms */
+    .form-body {
+        max-width: 95%;
+        margin: 1rem auto;
+    }
+
+    .form-Head {
+        font-size: 1.5rem;
+    }
+
+    .img-food {
+        height: 150px;
+    }
+
+    #ingredients {
+        height: 300px;
+    }
+
+    #instructions {
+        height: 400px;
+    }
+
+    /* Add form */
+    .form-group input,
+    .form-group select {
+        width: 100%;
+    }
+
+    textarea {
+        width: 100%;
+    }
+}
+
+/* Tablet devices (577px to 768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+    /* Header */
+    .header {
+        padding: 12px 20px;
+    }
+
+    .header h2 {
+        font-size: 1.4rem;
+    }
+
+    .logo img {
+        width: 60px;
+    }
+
+    /* Body sections */
+    .bdy {
+        margin-left: -50px;
+        height: auto;
+        min-height: 500px;
+    }
+
+    .bdy-container {
+        padding: 40px;
+    }
+
+    .pizza-left img {
+        width: 280px;
+    }
+
+    .first {
+        width: 250px;
+        margin-left: -250px;
+    }
+
+    .second {
+        width: 250px;
+        left: 200px;
+    }
+
+    .pizza-boy img {
+        width: 180px;
+    }
+
+    .bdy-text h1 {
+        font-size: 32px;
+    }
+
+    .cheese {
+        width: 150px;
+        height: 150px;
+    }
+
+    /* Signin form */
+    .form {
+        width: 400px;
+    }
+
+    /* Footer */
+    .footer-container {
+        justify-content: space-around;
+    }
+
+    /* Recipe cards */
+    .section-title {
+        font-size: 26px;
+    }
+
+    /* Forms */
+    .form-body {
+        max-width: 90%;
+    }
+
+    .img-food {
+        height: 180px;
+    }
+
+    #ingredients {
+        height: 400px;
+    }
+
+    #instructions {
+        height: 500px;
+    }
+}
+
+/* General responsive utilities */
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+}

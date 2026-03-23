@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Crust</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <div class="logo">
+        <div class="circle">
+            <img src="Images/logo.png" alt="Logo">
+        </div>
+        <h2><b>Golden Crust</b></h2>
+    </div>
+
+    <div class="head">
+        <h5><B>Recipes</B></h5>
+    </div>
+
+</header>
+
+<!--Body-->
+<!-- NAVBAR -->
+ <section class="nav-bar">
+    <ul class="nav nav-pills nav-fill flex-column flex-sm-row">
+        <li class="nav-item">
+            <a class="nav-link active" href="index.html">Recipes</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="add.html">Add Recipe</a>
+        </li>
+        <li class="nav-item flex-fill">
+            <form class="d-flex w-100" role="search" id="recipeSearchForm">
+                <input class="form-control me-2" id="recipeSearchInput" type="search" placeholder="Search" aria-label="Search" autocomplete="off"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </li>   
+    </ul>
+</section>
+
+<!-- PIZZA RECIPES -->
+<br><br>
+<h4 class="section-title">Pizzas Recipes</h4><br>
+
+<div class="container">
+
+    <div class="row justify-content-center g-4">
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/chickenPizza.png" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Chicken Pizza</h5>
+                    <p class="card-text">Delicious pizza recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="chickenPizza">See More</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/cheesePizza.png" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Cheese Pizza</h5>
+                    <p class="card-text">Classic cheese recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="cheesePizza">See More</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/vegPizza.jpg" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Veggie Pizza</h5>
+                    <p class="card-text">Healthy veggie recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="veggiePizza">See More</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/BBQPizza.jpg" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">BBQ Pizza</h5>
+                    <p class="card-text">BBQ flavored pizza</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="bbqPizza">See More</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- MELTS RECIPES -->
+
+<h5 class="section-title">Melts Recipes</h5>
+
+<div class="container">
+
+    <div class="row justify-content-center g-4">
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/chickenMelts.png" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Chicken Melt</h5>
+                    <p class="card-text">Tasty melt recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="chickenMelt">See More</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/cheeseMelts.png" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Cheese Melt</h5>
+                    <p class="card-text">Cheesy melt recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="cheeseMelt">See More</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+                <img src="Images/vegMelt.png" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Veg Melt</h5>
+                    <p class="card-text">Vegetable melt recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="vegMelt">See More</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card">
+            <img src="Images/spicyMelts.png" class="card-img-top img-fluid">
+                <div class="card-body text-center">
+                    <h5 class="card-title recipe-title">Spicy Melt</h5>
+                    <p class="card-text">Spicy melt recipe</p>
+                    <button class="Seemore-btn btn btn-primary" data-recipe="spicyMelt">See More</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- RECIPE MODAL -->
+<div class="modal fade" id="recipeModal" tabindex="-1" aria-labelledby="recipeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="recipeModalLabel">Recipe Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <img id="modalRecipeImage" src="" alt="Recipe Image" class="img-fluid mb-3">
+                <h4 id="modalRecipeTitle"></h4>
+                <h5>Ingredients:</h5>
+                <ul id="modalIngredients"></ul>
+                <h5>Instructions:</h5>
+                <ol id="modalInstructions"></ol>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-column">
+            <h3>Try Now</h3>
+            <p>Pizzas</p>
+            <p>Melts</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>About</h3>
+            <p>About Us</p>
+            <p>Feedback</p>
+            <p>Hot-line</p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Policy</h3>
+            <p>Terms & Conditions</p>
+            <p>Privacy Policy</p>
+        </div>
+    </div>
+
+    <div class="social"><br>
+        <h3>Find Us on Social Media.</h3>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/"><img src="Images/Facebook.png" alt="Facebook"></a>
+                <a href="https://www.instagram.com/"><img src="Images/Insta.png" alt="Instagram"></a>
+            </div>
+
+            <p class="copyright">
+                © 2026 Pizza Hut, Inc. All rights reserved. The Pizza Hut name, logos, 
+                and related marks are trademarks of Pizza Hut, Inc.
+            </p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
